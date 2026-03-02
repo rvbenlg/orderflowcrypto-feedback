@@ -4,11 +4,23 @@ Welcome! This is the public issue tracker for **OrderFlow Crypto**, a profession
 
 ## 🔗 Links
 
-- **Live Demo:** [Coming Soon]
-- **Contact:** info@yourdomain.com
-- **Documentation:** [Coming Soon]
+- **Live Demo:** https://www.orderflowcrypto.com
+- **Contact:** info@orderflowcrypto.com
 
-## 📝 How to Submit Feedback
+## � Support This Project
+
+Enjoy free orderflow analysis? Help keep it that way! Every contribution makes a difference. Thank you! 🙏
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://www.paypal.com/donate/?hosted_button_id=LNQMEL3SF43HC)
+
+Your support helps:
+
+- 🚀 Keep the platform free for all traders
+- 🔧 Maintain and improve existing features
+- ✨ Develop new tools and indicators
+- 📊 Cover hosting and data costs
+
+## �📝 How to Submit Feedback
 
 We value your input! Here's how you can help improve OrderFlow Crypto:
 
@@ -84,10 +96,12 @@ This repository is for feedback and feature requests only. The source code for O
 ## 📞 Contact
 
 For private inquiries, business proposals, or security concerns, please email:  
-**info@yourdomain.com**
+**info@orderflowcrypto.com**
 
 ---
 
 **Built with ❤️ for crypto traders who value professional orderflow analysis**
 
 _Have a question? [Open an issue](../../issues/new) and let's discuss!_
+
+**Love this tool? [Support the project](https://www.paypal.com/donate/?hosted_button_id=LNQMEL3SF43HC) to keep it free and improving!** ☕

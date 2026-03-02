@@ -83,7 +83,7 @@ _Note: Response times are estimates and may vary based on complexity and current
 
 ## 📧 Private Communication
 
-For sensitive matters, please email: **info@yourdomain.com**
+For sensitive matters, please email: **info@orderflowcrypto.com**
 
 This includes:
 
