@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+    - name: 📧 Email Support
+      url: mailto:info@orderflowcrypto.com
+      about: For private inquiries or security concerns
+    - name: 📖 Documentation
+      url: https://github.com/rvbenlg/orderflowcrypto-feedback
+      about: Check the README for project information
